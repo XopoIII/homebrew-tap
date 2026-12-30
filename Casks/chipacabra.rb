@@ -4,9 +4,9 @@
 cask "chipacabra" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.26.1"
-  sha256 arm:   "366e2ea4cefd5609d5cde12ebcfcea54eb3fc75e1dde4e39b143b67760ec97c2",
-         intel: "4a23fe1dca5410faade134c26756711b5baee572025716f673a2792f36004ea7"
+  version "0.28.0"
+  sha256 arm:   "a865a51c29c97ee71ff0999cc9f57aabf7512424853e8273497fb3fc4cd067af",
+         intel: "05b86482ac65c2703ba663d2fa5b81d823ecf0ad061472876c717fc790546c5f"
 
   url "https://github.com/Xopoiii/Chipacabra/releases/download/v#{version}/chipacabra-gui-#{arch}-apple-darwin.dmg"
   name "Chipacabra"
