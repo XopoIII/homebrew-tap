@@ -3,25 +3,25 @@
 class Cpc < Formula
   desc "Command-line interface for the Chipacabra software updater"
   homepage "https://github.com/Xopoiii/Chipacabra"
-  version "0.26.1"
+  version "0.28.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/Xopoiii/Chipacabra/releases/download/v0.26.1/cpc-aarch64-apple-darwin.tar.gz"
-      sha256 "dcb51a0acf43b19e6e3ca91554b6ccca124cd06146b1d77afc5ce032f82db89b"
+      url "https://github.com/Xopoiii/Chipacabra/releases/download/v0.28.0/cpc-aarch64-apple-darwin.tar.gz"
+      sha256 "bf5380ac86c651f9bbd11abd32881687dffd3192046310b6c519284085376d9c"
     end
 
     on_intel do
-      url "https://github.com/Xopoiii/Chipacabra/releases/download/v0.26.1/cpc-x86_64-apple-darwin.tar.gz"
-      sha256 "6ebe077f647dda5dc48f1400d6605d0e4e3916ded94a0cdb0762b3e0dbc274e9"
+      url "https://github.com/Xopoiii/Chipacabra/releases/download/v0.28.0/cpc-x86_64-apple-darwin.tar.gz"
+      sha256 "283d8de357560e659a69dd5a8edff2c1cd5f73d977027489c509cd6fa4b65920"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/Xopoiii/Chipacabra/releases/download/v0.26.1/cpc-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "1d68b4922569a40bbdf794c818b7cb92095402ad5f18a8b0e1c4de5c779d978d"
+      url "https://github.com/Xopoiii/Chipacabra/releases/download/v0.28.0/cpc-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "8d2067c2e00dad051343613f0b3b0cc3d7918257947b6edfd3a81ec38351532a"
     end
   end
 
